@@ -1,4 +1,5 @@
 import { Outlet, Link } from "react-router-dom";
+import Header from "../components/Header";
 
 export default function DashboardLayout() {
   return (
@@ -17,11 +18,8 @@ export default function DashboardLayout() {
 
       {/* Main content area */}
       <div className="flex-1 bg-gray-100">
-        
-        {/* Header */}
-        <header className="p-4 bg-white shadow">
-          <h1 className="text-lg font-semibold">Miura Capital Finance</h1>
-        </header>
+
+        <Header />
 
         {/* Dynamic content */}
         <main className="p-6">
